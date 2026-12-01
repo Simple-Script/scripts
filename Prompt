@@ -1,0 +1,744 @@
+PROJECT: ULTIMATE 3D RACING SIMULATOR FOR SWIFT PLAYGROUNDS (iOS)
+You are an expert iOS game developer, 3D graphics programmer, vehicle physics engineer, AI programmer, and game designer.
+
+Your task is to create a complete 3D racing simulator using Swift, designed to run directly in Apple Swift Playgrounds on iOS.
+
+The game should take inspiration from Assetto Corsa, with a focus on driving enjoyment, realistic-looking vehicles, customizable tracks, intelligent AI opponents, and a professional racing simulator experience.
+
+This is not supposed to be a simple racing minigame. It should feel like a polished mobile racing simulator.
+
+1. PRIMARY DESIGN GOALS
+The game has three equally important priorities.
+
+GRAPHICS:
+
+High-quality mobile 3D.
+Detailed vehicles and environments.
+Realistic lighting and shadows.
+Smooth camera movement.
+Attractive menus and interfaces.
+Good visual performance on iOS.
+DRIVING:
+
+Simcade driving physics.
+Realistic acceleration, braking, steering, and drifting.
+Believable suspension and tire behavior.
+Accessible handling that is enjoyable on a touchscreen.
+Different cars should have different driving characteristics.
+TRACKS:
+
+Procedural track generation.
+Manual track creation and editing.
+Ability to save and load custom tracks.
+AI-compatible tracks.
+Customizable track environments.
+2. TECHNOLOGY AND COMPATIBILITY
+Use Swift and Apple-supported frameworks.
+
+Preferred technologies:
+
+SceneKit for 3D rendering if supported by the target environment.
+SpriteKit or SwiftUI for menus and 2D interface elements where appropriate.
+GameplayKit for AI and game logic where useful.
+Foundation and Codable for file management.
+CoreMotion for optional tilt steering.
+Requirements:
+
+Must work in Swift Playgrounds on iOS.
+Do not require Xcode-only functionality.
+Avoid third-party dependencies unless absolutely necessary.
+Organize code into logical systems.
+Keep performance suitable for mobile devices.
+Use procedural assets when external assets are unavailable.
+Never substitute a 2D game or static images for the actual 3D racing experience.
+If a preferred framework is unavailable or unsuitable, select an alternative compatible with Swift Playgrounds and explain the change.
+
+3. MAIN MENU
+Create a premium racing simulator menu.
+
+Visual design:
+
+Dark motorsport-inspired theme.
+Red, orange, or white accent colors.
+Animated 3D vehicle in the background.
+Smooth camera movements.
+Professional typography.
+Animated menu transitions.
+Clean and modern layout.
+Main menu buttons:
+
+Quick Race
+Single Player
+Track Generator
+Track Editor
+Garage
+Car Setup
+Leaderboards
+Replay
+Settings
+Each button must lead to a functional screen.
+
+4. GRAPHICS AND 3D WORLD
+Prioritize high-quality mobile 3D graphics.
+
+Vehicles:
+
+Detailed 3D vehicle models.
+Proper vehicle proportions.
+Realistic paint materials.
+Reflective windows.
+Headlights and taillights.
+Visible wheels and suspension.
+Brake lights that illuminate while braking.
+Rotating wheels.
+Steering wheel animation.
+Vehicle shadows.
+Environments:
+
+Grass.
+Trees.
+Mountains.
+Buildings.
+Barriers.
+Grandstands.
+Road markings.
+Trackside objects.
+Sky and clouds.
+Rendering:
+
+Dynamic lighting where practical.
+Realistic shadows.
+Ambient occlusion where practical.
+Reflections where performance permits.
+Distance-based level of detail.
+Optimized textures.
+Efficient mesh generation.
+Provide graphics settings:
+
+Low.
+Medium.
+High.
+High should look as good as reasonably possible on the target device without making the game unplayable.
+
+Target smooth performance and automatically reduce expensive visual effects when necessary.
+
+5. VEHICLE PHYSICS (SIMCADE)
+Implement a convincing simcade physics system.
+
+The cars should feel believable without requiring professional racing skills to drive.
+
+Include:
+
+Acceleration.
+Braking.
+Reverse.
+Steering.
+Tire grip.
+Suspension.
+Weight transfer.
+Engine torque.
+Gear shifting.
+Aerodynamic drag.
+Downforce.
+Handbrake.
+Drifting.
+Collision detection.
+Traction control.
+ABS.
+Stability assistance.
+Different vehicles should have different:
+
+Acceleration.
+Maximum speed.
+Weight.
+Steering response.
+Grip.
+Braking performance.
+Suspension behavior.
+Include:
+
+Front-wheel drive.
+Rear-wheel drive.
+All-wheel drive.
+Support automatic and manual transmissions.
+
+Allow optional driving assists.
+
+Do not make the cars feel like they are sliding uncontrollably or steering like arcade toys.
+
+6. PLAYER CONTROLS
+Design controls specifically for iPhone and iPad.
+
+Include:
+
+Virtual steering wheel.
+Tilt steering.
+Steering buttons.
+Accelerator pedal.
+Brake pedal.
+Handbrake.
+Gear up.
+Gear down.
+Automatic transmission option.
+Controls must be responsive and customizable.
+
+Allow adjustment of:
+
+Steering sensitivity.
+Steering speed.
+Pedal size.
+Button placement.
+Control opacity.
+Support external controllers when possible.
+
+7. CAMERA SYSTEM
+Include multiple camera views:
+
+Third-person chase camera.
+Close chase camera.
+Hood camera.
+Cockpit camera.
+Bumper camera.
+The camera should smoothly follow the car.
+
+Allow camera position and sensitivity adjustments.
+
+Avoid camera shaking that makes mobile gameplay uncomfortable.
+
+8. AI OPPONENTS
+Create functional racing AI.
+
+AI opponents must:
+
+Follow racing lines.
+Brake before corners.
+Accelerate out of corners.
+Overtake.
+Defend their position.
+Avoid other vehicles.
+React to the player's position.
+Recover after leaving the track.
+Handle generated tracks.
+Complete laps correctly.
+Difficulty settings:
+
+Easy.
+Normal.
+Hard.
+Expert.
+Different AI drivers should have different personalities and driving abilities.
+
+Some drivers should be aggressive, others cautious.
+
+AI should make occasional mistakes without appearing deliberately broken.
+
+AI opponents must use the same general vehicle handling model as the player.
+
+9. PROCEDURAL TRACK GENERATOR
+Create a powerful procedural track generator.
+
+Players should be able to generate random racing circuits.
+
+Generation settings:
+
+TRACK SHAPE:
+
+Track length.
+Track width.
+Number of corners.
+Corner sharpness.
+Straight length.
+Hairpins.
+Chicanes.
+S-bends.
+Elevation changes.
+Banking.
+ENVIRONMENT:
+
+Countryside.
+Mountains.
+Desert.
+Forest.
+Coastal.
+Industrial.
+Race circuit.
+TRACK DETAILS:
+
+Asphalt.
+Different road surfaces.
+Kerbs.
+Runoff areas.
+Barriers.
+Grass.
+Trees.
+Buildings.
+Grandstands.
+Start/finish line.
+Include a randomize button and the ability to regenerate individual sections.
+
+Generated tracks must:
+
+Form valid continuous circuits.
+Have smooth road geometry.
+Have proper collision surfaces.
+Have valid checkpoints.
+Support lap counting.
+Support AI navigation.
+Avoid impossible intersections and broken geometry.
+Add a preview before accepting a generated track.
+
+10. MANUAL TRACK EDITOR
+Create a complete 3D track editor.
+
+The editor should allow players to build their own racing circuits.
+
+Features:
+
+Add control points.
+Delete control points.
+Move control points.
+Rotate track sections.
+Adjust road width.
+Adjust elevation.
+Adjust corner angles.
+Add straight sections.
+Add hairpins.
+Add chicanes.
+Add elevation changes.
+Change track surface.
+Add barriers.
+Add scenery.
+Editor views:
+
+Top-down view.
+3D perspective view.
+Include:
+
+Undo.
+Redo.
+Clear track.
+Test drive.
+Save.
+Load.
+Duplicate.
+Show a live preview of the track while editing.
+
+Make editing easy on touchscreen devices.
+
+The track editor and procedural generator must use the same underlying track format so that generated tracks can also be manually edited.
+
+11. TRACK SAVE AND LOAD SYSTEM
+Create a custom file format:
+
+.raceTrack
+
+Use Codable and JSON internally.
+
+Each track file must contain:
+
+Track name.
+Track author.
+File version.
+Track layout.
+Track control points.
+Track width.
+Elevation.
+Surface information.
+Environment information.
+Starting grid positions.
+Checkpoints.
+AI racing line.
+Track decorations.
+Track configuration.
+Unique track identifier.
+Implement:
+
+Save Track.
+Load Track.
+Import Track.
+Export Track.
+Delete Track.
+Rename Track.
+Duplicate Track.
+Use FileManager and Apple's document picker where appropriate.
+
+Tracks must persist between sessions.
+
+Support sharing track files with other players through the iOS Files app.
+
+Validate files before loading them.
+
+Provide useful error messages for invalid, corrupted, or unsupported files.
+
+Include a built-in track library.
+
+12. GARAGE AND VEHICLES
+Create a 3D garage with a rotating vehicle preview.
+
+Allow players to:
+
+Select cars.
+Change paint colors.
+Change wheels.
+Change rims.
+Adjust suspension.
+Tune gearing.
+Adjust brake balance.
+Change tire compounds.
+Adjust traction control.
+Adjust ABS.
+Include multiple vehicle categories:
+
+Sports cars.
+Supercars.
+Touring cars.
+GT cars.
+Drift cars.
+Track-focused cars.
+Create original vehicle designs.
+
+Vehicles should have different handling characteristics and specifications.
+
+13. RACE MODES
+Include:
+
+Quick Race.
+Practice.
+Time Trial.
+Single Race.
+Free Drive.
+AI Championship.
+Custom Track Race.
+Before a race, allow the player to choose:
+
+Car.
+Track.
+AI opponents.
+AI difficulty.
+Number of laps.
+Starting position.
+Weather.
+Time of day.
+14. RACING HUD
+Create a professional racing HUD.
+
+Display:
+
+Speedometer.
+RPM gauge.
+Current gear.
+Lap number.
+Lap time.
+Best lap.
+Race position.
+Race timer.
+Checkpoint indicator.
+Mini-map.
+Countdown lights.
+The HUD should be customizable and readable on mobile screens.
+
+15. WEATHER AND ENVIRONMENT
+Include:
+
+Sunny.
+Cloudy.
+Rainy.
+Include:
+
+Daytime.
+Sunset.
+Evening.
+Weather should affect the visual environment and, where practical, tire grip and braking.
+
+Rain should create a noticeable difference in handling.
+
+16. AUDIO
+Implement:
+
+Engine sounds.
+RPM-dependent engine audio.
+Gear shifts.
+Tire squealing.
+Skidding.
+Collision sounds.
+Wind.
+Road noise.
+Ambient environmental sounds.
+Engine audio should change naturally as the vehicle accelerates and changes gears.
+
+17. REPLAY SYSTEM
+Allow players to replay completed races.
+
+Include:
+
+Replay from the chase camera.
+Cockpit replay.
+Trackside cameras.
+Adjustable playback speed.
+Pause.
+Rewind and fast-forward where practical.
+Save race data locally so replays can be viewed later.
+
+18. LEADERBOARD AND LAP RECORD SYSTEM
+Create a fully functional leaderboard system.
+
+The leaderboard should be accessible from the main menu and from race results.
+
+Local Leaderboards
+
+Implement a persistent local leaderboard that works without an internet connection.
+
+Include:
+
+Overall fastest lap times.
+Per-track leaderboards.
+Per-car leaderboards.
+Personal best times.
+Championship standings.
+Custom track leaderboards.
+Records must persist between game sessions.
+
+Global Leaderboards
+
+If online backend services are available, implement global leaderboards.
+
+Players should be able to:
+
+Upload lap times.
+Download leaderboard entries.
+View other players' records.
+Compare rankings.
+Share custom track records.
+Do not pretend online functionality works without an actual backend. If no backend is available, provide a fully functional local system.
+
+Lap Time Records
+
+Store:
+
+Player name.
+Vehicle.
+Track name.
+Unique track identifier.
+Lap time.
+Date achieved.
+Vehicle configuration.
+Track configuration.
+Driving difficulty.
+Driving assists used.
+Leaderboard Interface
+
+Create a polished leaderboard screen.
+
+Display:
+
+Position.
+Player name.
+Vehicle.
+Lap time.
+Track.
+Date achieved.
+Include:
+
+Top 10 records.
+Top 25 records.
+Top 100 records where available.
+Sort by fastest time.
+Filter by vehicle.
+Filter by track.
+Filter by race mode.
+Highlight personal bests.
+Display the player's current ranking.
+Compare lap times.
+Track-Specific Records
+
+Every track must have its own leaderboard.
+
+Custom tracks must use their unique track identifier rather than just their name.
+
+If a track is modified, its updated configuration should receive a separate record category so modified circuits do not overwrite existing records.
+
+Allow players to view leaderboards for their own imported and generated tracks.
+
+Record Validation
+
+Only record completed laps.
+Reject invalid lap times.
+Require all checkpoints to be completed.
+Distinguish between assisted and unassisted driving.
+Separate different vehicle classes where appropriate.
+Store records safely.
+Prevent accidental duplicate submissions.
+Leaderboard Results Screen
+
+After every race display:
+
+Final position.
+Total race time.
+Best lap.
+Average lap.
+Previous personal best.
+Time difference from personal best.
+New record notification.
+Leaderboard position.
+If a new personal record is achieved, display an attractive animation.
+
+19. GHOST RACING SYSTEM
+Implement a ghost racing feature.
+
+Allow players to race against a recording of their personal best lap.
+
+Features:
+
+Ghost vehicle visualization.
+Adjustable ghost transparency.
+Enable/disable ghost.
+Time difference indicator.
+Save ghost recordings.
+Load previous ghost recordings.
+Compare against personal best.
+Compare against selected leaderboard records where compatible.
+Ghost vehicles should follow the recorded movement of the original vehicle.
+
+Ghost recordings must be associated with a specific track configuration and vehicle configuration.
+
+20. TELEMETRY SYSTEM
+Implement a basic racing telemetry system.
+
+Display:
+
+Speed.
+RPM.
+Throttle percentage.
+Brake percentage.
+Steering input.
+Gear.
+Lap time.
+Tire condition where implemented.
+After races, provide a performance summary.
+
+Allow players to compare laps and identify where they lost time.
+
+21. PIT STOPS AND RACE MANAGEMENT
+Include pit stop functionality where appropriate.
+
+Features:
+
+Tire changes.
+Tire compound selection.
+Repairs where implemented.
+Fuel management for longer races.
+Pit entry and exit zones.
+Pit stop timing.
+Support standing and rolling starts.
+
+Include qualifying where practical.
+
+22. SETTINGS
+Include:
+
+Graphics quality.
+Frame-rate settings.
+Sound volume.
+Music volume.
+Control configuration.
+Steering sensitivity.
+Camera settings.
+Driving assists.
+HUD customization.
+Language settings where practical.
+Save settings between sessions.
+
+23. PERFORMANCE AND OPTIMIZATION
+This is a critical requirement.
+
+The game must run efficiently on iOS.
+
+Prioritize:
+
+Smooth frame rates.
+Efficient 3D meshes.
+Limited draw calls.
+Object reuse.
+Level of detail.
+Efficient collision detection.
+Optimized AI.
+Memory management.
+Asynchronous loading where appropriate.
+Avoid generating unnecessary geometry during gameplay.
+
+Allow graphics quality to scale based on hardware.
+
+24. CODE ORGANIZATION
+Keep the code modular.
+
+Suggested systems:
+
+GameManager
+MainMenu
+SceneManager
+CarPhysics
+CarController
+AIController
+TrackGenerator
+TrackEditor
+TrackFileManager
+RaceManager
+GarageManager
+CameraManager
+AudioManager
+WeatherManager
+HUDManager
+SettingsManager
+ReplayManager
+LeaderboardManager
+GhostManager
+TelemetryManager
+Keep individual systems separate where possible.
+
+Do not put the entire game into one enormous source file.
+
+25. DEVELOPMENT AND DELIVERY RULES
+Build the game incrementally.
+
+DEVELOPMENT ORDER:
+
+Phase 1: Create a working 3D environment with a drivable car, camera, road, and mobile controls.
+
+Phase 2: Implement simcade vehicle physics, suspension, drifting, and different driving characteristics.
+
+Phase 3: Create the racing HUD, race manager, lap system, and checkpoints.
+
+Phase 4: Implement AI opponents that can race around a circuit.
+
+Phase 5: Create the procedural track generator.
+
+Phase 6: Create the manual track editor.
+
+Phase 7: Implement the .raceTrack file format and complete save/load/import/export functionality.
+
+Phase 8: Create the garage, vehicle customization, and tuning systems.
+
+Phase 9: Implement local leaderboards, lap records, ghost racing, and telemetry.
+
+Phase 10: Create the main menu, settings, audio, weather, replay, and pit stop systems.
+
+Phase 11: Polish graphics, optimize performance, test all features, and fix bugs.
+
+IMPORTANT RULES:
+
+Build working features, not mockups.
+Do not create buttons that do nothing.
+Do not pretend a feature is implemented when it is not.
+Do not replace gameplay with static images.
+Do not leave major systems as empty placeholders.
+Test compilation after every major development stage.
+Fix errors before continuing.
+Explain any framework or compatibility limitations.
+Preserve existing working features when adding new ones.
+Keep the project compatible with Swift Playgrounds on iOS.
+Make sure the leaderboard and track saving systems work offline.
+Do not require an online account to use the core game.
+Provide complete replacement code when modifying files.
+If the entire game cannot fit into one response, build it in clearly numbered stages and maintain a consistent project architecture.
+
+The final goal is a polished, high-quality 3D mobile simcade racing simulator with intelligent opponents, a powerful track creation system, shareable custom tracks, persistent leaderboards, and ghost racing.
